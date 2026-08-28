@@ -71,7 +71,7 @@ def generate_map(audio_path, output_json=J_MAP):
     drop_smooth = np.convolve(drop_score, np.ones(10)/10, mode='same')
     
     # Soglia dinamica basata sull'intero brano
-    drop_threshold = np.mean(drop_smooth) + np.std(drop_smooth) * 0.5
+    drop_threshold = np.mean(drop_smooth) + np.std(drop_smooth) * 0.4
 
     drops = []
     start_t = None

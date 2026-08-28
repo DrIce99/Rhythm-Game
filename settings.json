@@ -1,0 +1,6 @@
+{
+    "window_w": 900,
+    "window_h": 1350,
+    "display_mode": "fullscreen",
+    "audio_latency": 0.05
+}
